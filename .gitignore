@@ -36,6 +36,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local agent tooling
+.agents
+.claude
+.sisyphus
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "installCommand": "bun install",
+  "buildCommand": "bun run build",
+  "functions": {
+    "src/app/api/**/*.{js,ts}": {
+      "maxDuration": 30
+    }
+  }
+}
